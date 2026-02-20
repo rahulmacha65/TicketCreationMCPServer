@@ -1,0 +1,17 @@
+﻿# Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
